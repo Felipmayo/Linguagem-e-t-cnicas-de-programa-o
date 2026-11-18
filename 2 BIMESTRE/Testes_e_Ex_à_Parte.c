@@ -141,3 +141,63 @@ for(int i=0; i < 7; i++){
 }
 
 //-----------------------------------------------------------------------------------------------------------------
+
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int num, i;
+    printf("Insira um numero inteiro: ");
+    scanf("%d", &num);
+    for(i=1; i<11; i++){
+        printf("%d x %d = %d\n", num, i, num*i);
+    }
+    return 0;
+}
+
+//-----------------------------------------------------------------------------------------------------------------
+
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int i; 
+    int n[10];
+    int soma = 0;
+    int par = 0;
+    int impar = 0;
+    for(i=0; i<10; i++){
+        printf("Insira um numero: ");
+        scanf("%d", &n[i]);
+        if(n[i] % 2 == 0){
+            printf("%d eh par\n", n[i]);
+            soma += n[i];
+            par += 1;
+        }
+        else{
+            printf("%d eh impar\n", n[i]);
+            impar += 1;  
+        }
+    }
+    printf("Quantidade de pares: %d\n", par);
+    printf("Quantidade de impares: %d\n", impar);
+    printf("A soma dos pares eh: %d", soma);
+    return 0;
+}
+
+//-----------------------------------------------------------------------------------------------------------------
+
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int n;
+    int soma = 0;
+    printf("Insira um numero: (0- Encerra) ");
+    scanf("%d", &n);
+    soma += n;
+    while(n != 0){
+    printf("Insira um numero: (0- Encerra) ");
+    scanf("%d", &n);
+    soma += n;
+    }
+    printf("A soma dos numeros é: %d", soma);
+    return 0;
+}
